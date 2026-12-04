@@ -1,0 +1,8 @@
+{
+ "schema": "cain42.study.manifest.v1",
+ "study": "verification",
+ "files": {
+  "2026-12-03_INTERNAL_VERIFICATION_LOG.md": "9fb7b886cbdd50c127117efa500aa414da330b3f268b6c2b819fab91eea06034"
+ },
+ "count": 1
+}
